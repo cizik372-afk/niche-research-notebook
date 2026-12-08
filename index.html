@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Niche Research Notebook</title>
+<meta name="description" content="Niche Research Notebook: a private, single-user research tool that uses YouTube API Services.">
+<style>
+:root{--ink:#1c2430;--muted:#5b6675;--line:#dfe4ea;--bg:#f6f7f9;--card:#ffffff;--accent:#0b5cad}
+*{box-sizing:border-box}
+html{font-size:17px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,"Times New Roman",serif;line-height:1.6}
+header{background:var(--card);border-bottom:1px solid var(--line)}
+.wrap{max-width:820px;margin:0 auto;padding:0 24px}
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;padding-top:18px;padding-bottom:18px}
+.brand{font-family:"Segoe UI",Arial,sans-serif;font-weight:700;font-size:1.05rem;letter-spacing:.01em;color:var(--ink);text-decoration:none}
+nav a{font-family:"Segoe UI",Arial,sans-serif;font-size:.92rem;color:var(--accent);text-decoration:none;margin-left:20px}
+nav a:first-child{margin-left:0}
+nav a:hover,nav a[aria-current=page]{text-decoration:underline}
+main{padding:40px 0 56px}
+h1{font-family:"Segoe UI",Arial,sans-serif;font-size:1.9rem;line-height:1.2;margin:0 0 10px}
+h2{font-family:"Segoe UI",Arial,sans-serif;font-size:1.15rem;margin:34px 0 8px}
+p,li{font-size:1rem}
+.lead{font-size:1.12rem;color:var(--muted);margin:0 0 26px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:18px 22px;margin:22px 0}
+.card p{margin:.4em 0}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-family:"Segoe UI",Arial,sans-serif;font-size:.92rem}
+th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:9px 10px 9px 0}
+th{color:var(--muted);font-weight:600}
+a{color:var(--accent)}
+footer{border-top:1px solid var(--line);background:var(--card);padding:20px 0;font-family:"Segoe UI",Arial,sans-serif;font-size:.86rem;color:var(--muted)}
+footer a{margin-right:18px}
+.small{font-size:.9rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<header><div class="wrap top"><a class="brand" href="index.html">Niche Research Notebook</a><nav><a href="index.html" aria-current="page">Overview</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a></nav></div></header>
+<main><div class="wrap">
+
+<h1>Niche Research Notebook</h1>
+<p class="lead">A private research tool that helps one independent creator decide which topics are worth making videos about.</p>
+
+<div class="card">
+<p><strong>This tool uses YouTube API Services.</strong> Read the <a href="privacy.html">Privacy Policy</a> and the <a href="terms.html">Terms of Use</a>.</p>
+</div>
+
+<h2>What it does</h2>
+<p>Before committing weeks of production to a subject, the developer wants to know whether viewers are already well served there. The tool looks up public channel and video information through the YouTube Data API, groups recently created channels by topic, and produces a short internal report that shows where viewers are searching and watching but have few videos to choose from.</p>
+
+<h2>Who uses it</h2>
+<p>Only its developer. The tool is a local command-line program on the developer's own computer. It has no sign-in, no hosted service, no other users and no customers. Nothing it produces is published, sold or redistributed.</p>
+
+<h2>What it does not do</h2>
+<ul>
+<li>It does not ask anyone to sign in with a Google Account and does not use OAuth.</li>
+<li>It does not access private or authorized data of any YouTube user.</li>
+<li>It does not download, store or re-host video or audio content.</li>
+<li>It does not show advertising and does not use cookies or trackers.</li>
+</ul>
+
+<h2>How the data flows</h2>
+<table>
+<tr><th>Step</th><th>What happens</th></tr>
+<tr><td>1. Search</td><td>The tool sends topic queries to <code>search.list</code> and keeps the returned channel and video IDs.</td></tr>
+<tr><td>2. Look up</td><td>It reads public details for those IDs with <code>channels.list</code>, <code>videos.list</code> and <code>playlistItems.list</code>.</td></tr>
+<tr><td>3. Store</td><td>Results are saved in local files on the developer's computer, each with the date it was retrieved.</td></tr>
+<tr><td>4. Report</td><td>The developer reads an internal report. Any figure the tool calculates itself is labelled as its own calculation, not as YouTube data.</td></tr>
+<tr><td>5. Refresh or delete</td><td>Stored data is refreshed or deleted on the schedule described in the <a href="privacy.html">Privacy Policy</a>.</td></tr>
+</table>
+
+<h2>Contact</h2>
+<p>Questions, complaints and data removal requests: <a href="https://github.com/cizik372-afk/niche-research-notebook/issues">open an issue in the project repository</a>.</p>
+<p class="small">Last updated: 8 December 2026</p>
+
+</div></main>
+<footer><div class="wrap"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a><a href="http://www.google.com/policies/privacy">Google Privacy Policy</a><br>Niche Research Notebook uses YouTube API Services. It is not affiliated with or endorsed by YouTube or Google.</div></footer>
+</body>
+</html>
